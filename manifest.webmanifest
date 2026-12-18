@@ -1,0 +1,9 @@
+{
+  "name": "Boot-Peilung",
+  "short_name": "Peilung",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071c27",
+  "theme_color": "#092b3a",
+  "lang": "de"
+}
